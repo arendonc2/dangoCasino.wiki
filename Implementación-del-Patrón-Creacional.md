@@ -1,1 +1,1 @@
-Diagram in proces
+Diagram in process
