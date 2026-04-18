@@ -27,9 +27,6 @@ Migrar esta lógica a un microservicio en Flask permite:
 
 ## Arquitectura (Strangler Pattern)
 
-```mermaid
-graph TD
-
 User --> Nginx
 
 Nginx -->|/api/v1| Django
