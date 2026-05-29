@@ -8,5 +8,5 @@ The objective of this documentation is to explain the architectural decisions, d
 
 - [Implementación del Patrón Creacional](Implementación-del-Patrón-Creacional)
 - [Deliverable 1](deliverable1)
-- [Diseño de arquitectura](Diseño de arquitectura)
+- [Diseño de arquitectura](Diseño-de-arquitectura)
 
