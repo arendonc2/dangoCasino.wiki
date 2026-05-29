@@ -1,8 +1,8 @@
 # DangoCasino – Technical Documentation
 
-This Wiki contains the technical documentation for the DangoCasino project, a web-based casino application developed using Django and a layered architecture approach.
 
-The objective of this documentation is to explain the architectural decisions, design patterns, and responsibilities of each layer within the system.
+Esta Wiki contiene la documentación tecnica para el proyecto DangoCasino, u casino web desarrollado usando Django y Flask y una arquitectura enfocada en capas.
+
 
 ## Contents
 
